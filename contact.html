@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Pawperty Care</title>
+<meta name="claude:search" content="Website for Pawperty Care, an in-home pet sitting and home management service. Pages cover pet sitting stays, home care such as cleaning, organizing, seasonal maintenance, grocery stocking, home inventories, vendor coordination and monthly or second-home plans, the company story and a quote request form. Friendly blue and coral design with an illustrated house, dog and cat.">
+<meta name="description" content="Request a quote for in-home pet sitting and home care from Pawperty Care.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 19 20 5l16 14" fill="none" stroke="#ffc93c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 17v17h22V17" fill="#fff"/><g fill="#ff6f59"><ellipse cx="20" cy="27.5" rx="4.6" ry="3.8"/><circle cx="14.6" cy="22" r="2"/><circle cx="18" cy="19.4" r="2"/><circle cx="22" cy="19.4" r="2"/><circle cx="25.4" cy="22" r="2"/></g></svg><span>Pawperty<b>.care</b></span></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav"><a href="index.html">Home</a><a href="pet-sitting.html">Pet Sitting</a><a href="home-care.html">Home Care</a><a href="about.html">About</a><a href="contact.html" aria-current=page>Contact</a></nav>
+  </div>
+</header>
+<main>
+<section class="band blue pagehead"><div class="wrap">
+  <h1>Request a quote</h1>
+  <p class="lead">Tell us about your pets, your home and your dates. We'll follow up to set up a free meet and greet.</p>
+</div></section>
+
+<section class="band"><div class="wrap two">
+  <form id="quote" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <div class="row">
+      <label for="name">Your name<input id="name" name="name" autocomplete="name" required></label>
+      <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="row">
+      <label for="phone">Phone<input id="phone" name="phone" type="tel" autocomplete="tel"></label>
+      <label for="zip">ZIP code<input id="zip" name="zip" inputmode="numeric" autocomplete="postal-code"></label>
+    </div>
+    <div class="row">
+      <label for="start">Start date<input id="start" name="start" type="date"></label>
+      <label for="end">End date<input id="end" name="end" type="date"></label>
+    </div>
+    <fieldset>
+      <legend>What would you like?</legend>
+      <div class="checks"><label><input type="checkbox" name="services" value="Pet sitting stay">Pet sitting stay</label><label><input type="checkbox" name="services" value="Come-home reset">Come-home reset</label><label><input type="checkbox" name="services" value="Groceries stocked">Groceries stocked</label><label><input type="checkbox" name="services" value="Fridge and pantry">Fridge and pantry</label><label><input type="checkbox" name="services" value="Home organizing">Home organizing</label><label><input type="checkbox" name="services" value="Cleaning">Cleaning</label><label><input type="checkbox" name="services" value="Yard and plants">Yard and plants</label><label><input type="checkbox" name="services" value="Maintenance check">Maintenance check</label><label><input type="checkbox" name="services" value="Seasonal care">Seasonal care</label><label><input type="checkbox" name="services" value="Home inventory">Home inventory</label><label><input type="checkbox" name="services" value="Quotes and contractors">Quotes and contractors</label><label><input type="checkbox" name="services" value="Guest or listing prep">Guest or listing prep</label><label><input type="checkbox" name="services" value="Design and setup">Design and setup</label><label><input type="checkbox" name="services" value="Monthly home care">Monthly home care</label><label><input type="checkbox" name="services" value="Second-home care">Second-home care</label></div>
+    </fieldset>
+    <label for="pets">Your pets<input id="pets" name="pets" placeholder="For example: 2 cats, 1 senior dog"></label>
+    <label for="message">Anything else we should know?<textarea id="message" name="message" placeholder="Routines, medications, projects around the house or repairs you'd like quotes on"></textarea></label>
+    <div><button class="btn" type="submit">Send request</button></div>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+  </form>
+
+  <div>
+    <div class="card coral" style="margin-bottom:24px">
+      <h3>Prefer to reach out directly?</h3>
+      <p>Email <a href="mailto:hello@pawperty.care"><b>hello@pawperty.care</b></a></p>
+    </div>
+    <h2>Questions owners ask</h2>
+    <details><summary>Do you stay in our home?</summary><p>Yes. We're in-home pet sitters, so your pets have company and your house is lived in while you're away.</p></details>
+    <details><summary>Do you offer dog walking on its own?</summary><p>No. Walks are part of every pet sitting stay, but we don't offer standalone walking visits.</p></details>
+    <details><summary>Can I book home care without pet sitting?</summary><p>Yes. Cleaning, organizing, maintenance checks, seasonal care, inventories and design can all be booked on their own.</p></details>
+    <details><summary>Do we have to be traveling to use you?</summary><p>No. Monthly home care plans and second-home checks work whether you're home, away or between seasons.</p></details>
+    <details><summary>What if you don't do something I need?</summary><p>We'll find someone who does. We collect quotes, meet contractors at your house and check the work. Coordination is billed as an administrative fee, and about three weeks' notice helps.</p></details>
+    <details><summary>Will you throw out our food?</summary><p>Only what's expired or spoiled, unless you tell us otherwise. Everything else gets organized so you can see what you have.</p></details>
+    <details><summary>What happens if something goes wrong?</summary><p>We contact you right away, and your emergency contact or vet if needed, then follow up with photos and notes.</p></details>
+  </div>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo foot" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 19 20 5l16 14" fill="none" stroke="#ffc93c" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 17v17h22V17" fill="#fff"/><g fill="#ff6f59"><ellipse cx="20" cy="27.5" rx="4.6" ry="3.8"/><circle cx="14.6" cy="22" r="2"/><circle cx="18" cy="19.4" r="2"/><circle cx="22" cy="19.4" r="2"/><circle cx="25.4" cy="22" r="2"/></g></svg><span>Pawperty<b>.care</b></span></a>
+      <p>In-home pet sitting and home management. Happy pets while you are away, and a better-kept home when you get back.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="index.html">Home</a></li><li><a href="pet-sitting.html">Pet Sitting</a></li><li><a href="home-care.html">Home Care</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <ul>
+        <li><a href="mailto:hello@pawperty.care">hello@pawperty.care</a></li>
+        <li><a href="contact.html">Request a quote</a></li>
+      </ul>
+    </div>
+    <p class="fine">© <span id="year">2026</span> Pawperty Care. All rights reserved.</p>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
