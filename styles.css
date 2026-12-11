@@ -122,3 +122,40 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2a3e56;padding-top:20px;font
 }
 .two .steps{grid-template-columns:minmax(0,1fr);gap:4px}.two .steps li::after{display:none}
 .blue .card{color:var(--ink)}.blue .card p{color:var(--soft)}.blue .card h3{color:var(--ink)}
+
+/* little touches */
+.cta{position:relative;overflow:hidden}
+.cta .wrap{position:relative}
+.trail{position:absolute;left:0;right:0;bottom:8px;display:flex;justify-content:space-around;align-items:flex-end;pointer-events:none;color:rgba(255,255,255,.16)}
+.trail span{width:24px;transform:rotate(90deg)}
+.trail span:nth-child(even){margin-bottom:26px}
+.puff{opacity:.5}
+.hero svg *{transform-box:fill-box}
+@media(prefers-reduced-motion:no-preference){
+  .glow{transform-origin:center;animation:glow 4s ease-in-out infinite}
+  @keyframes glow{50%{transform:scale(1.14);opacity:.4}}
+  .cloud{animation:drift 30s linear infinite alternate}
+  .c2{animation-duration:42s;animation-direction:alternate-reverse}
+  @keyframes drift{to{transform:translateX(60px)}}
+  .puff{opacity:0;transform-origin:center;animation:puff 4.5s ease-out infinite}
+  .p2{animation-delay:1.5s}.p3{animation-delay:3s}
+  @keyframes puff{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:.75}100%{opacity:0;transform:translate(16px,-56px) scale(1.7)}}
+  .bird{transform-origin:50% 100%;animation:hop 5s infinite}
+  @keyframes hop{0%,80%,88%,96%,100%{transform:none}84%{transform:translateY(-9px)}92%{transform:translateY(-5px)}}
+  .bhead{transform-origin:30% 100%;animation:bob 2.6s ease-in-out infinite}
+  @keyframes bob{0%,60%,100%{transform:none}70%{transform:rotate(-14deg)}82%{transform:rotate(6deg)}}
+  .flag{transform-origin:15% 100%;animation:flag 7s ease-in-out infinite}
+  @keyframes flag{0%,35%,100%{transform:rotate(90deg)}45%,85%{transform:none}}
+  .dhead{transform-origin:30% 70%;animation:tilt 8s ease-in-out infinite}
+  @keyframes tilt{0%,68%,94%,100%{transform:none}74%,88%{transform:rotate(-11deg)}}
+  .eye{transform-origin:center;animation:blink 4.5s infinite}
+  @keyframes blink{0%,93%,100%{transform:none}96%{transform:scaleY(.1)}}
+  .trail span{opacity:0;animation:step 6s infinite;animation-delay:calc(var(--i) * .4s)}
+  .trail{color:rgba(255,255,255,.22)}
+  @keyframes step{0%{opacity:0}6%,45%{opacity:1}65%,100%{opacity:0}}
+  .card{transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-4px);box-shadow:0 1px 0 var(--line),0 18px 36px -18px rgba(20,36,58,.45)}
+  .card:hover .icon svg{animation:wiggle .5s ease-in-out}
+  @keyframes wiggle{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
+}
+.trail span{width:30px}.trail svg{width:100%;height:auto}
