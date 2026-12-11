@@ -159,3 +159,4 @@ footer .fine{grid-column:1/-1;border-top:1px solid #2a3e56;padding-top:20px;font
   @keyframes wiggle{25%{transform:rotate(-12deg)}75%{transform:rotate(12deg)}}
 }
 .trail span{width:30px}.trail svg{width:100%;height:auto}
+.trail span{width:40px}.trail span:nth-child(even){margin-bottom:34px}@media(prefers-reduced-motion:no-preference){.trail{color:rgba(255,255,255,.28)}}
